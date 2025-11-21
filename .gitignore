@@ -1,0 +1,80 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+dist/
+build/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+pnpm-debug.log*
+text.txt
+
+# System junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Backend dependencies
+backend/node_modules/
+
+# Backend build output (TS or bundlers)
+backend/dist/
+backend/build/
+backend/out/
+
+# Backend environment & secrets
+backend/.env/
+backend/.env.*
+!backend/.env.example
+
+# DB-related junk
+backend/*.sqlite
+backend/*.db
+backend/*.db-journal
+backend/mongo-data/
+backend/postgres-data/
+backend/redis-data/
+
+# Uploads (if you store locally — which you shouldn't)
+backend/uploads/
+backend/public/uploads/
+
+# Temp + cache
+backend/tmp/
+backend/.cache/
+backend/cache/
+backend/.temp/
+
+# Logs
+backend/logs/
+backend/*.log
+
+# PM2 / Nodemon / TypeScript junk
+backend/pids/
+backend/*.pid
+backend/*.seed
+backend/*.seed.js
+backend/*.tgz
+
+# IDE/Editor artifacts
+backend/.vscode/
+backend/.idea/
+backend/*.swp
+
+# OS junk
+backend/.DS_Store
+backend/Thumbs.db

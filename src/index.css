@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+body {
+  font-family: Arial, sans-serif;
+}
+.bg-brand{
+    background-color: #fa7275;
+}
+.text-brand{
+    color: #fa7275;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for Firefox */
+.no-scrollbar {
+  scrollbar-width: none;
+}
